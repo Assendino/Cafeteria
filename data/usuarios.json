@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "nome": "Edjair rodrigues",
+    "email": "edjair@cafeteria.com",
+    "senha": "1234"
+  },
+  {
+    "id": 2,
+    "nome": "Assendino",
+    "email": "assendino@cafeteria.com",
+    "senha": "1234"
+  },
+  {
+    "id": 3,
+    "nome": "Caio",
+    "email": "caio@cafeteria.com",
+    "senha": "1234"
+  },
+  {
+    "id": 4,
+    "nome": "Anthony",
+    "email": "Anthony@cafeteria.com",
+    "senha": "1234"
+  },
+  {
+    "id": 5,
+    "nome": "pedro",
+    "email": "pedro@cafeteria.com",
+    "senha": "1234"
+  },
+  {
+    "id": 6,
+    "nome": "Vinicius",
+    "email": "vinicius@cafeteria.com",
+    "senha": "1234"
+  },
+  {
+    "id": 7,
+    "nome": "Novo Integrante",
+    "email": "novo@cafeteria.com",
+    "senha": "1234"
+  }
+]

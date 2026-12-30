@@ -1,0 +1,155 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f0ea;
+    color: #2f241d;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #5c3d2e;
+    color: #ffffff;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 22px;
+}
+
+nav a {
+    color: #f5f0ea;
+    text-decoration: none;
+    margin-left: 16px;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+nav a:hover,
+nav a.ativo {
+    background-color: #7c5440;
+}
+
+.container {
+    max-width: 850px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border: 1px solid #dfd3c3;
+}
+
+.card h2 {
+    margin-bottom: 14px;
+    color: #5c3d2e;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input,
+select {
+    padding: 8px;
+    border: 1px solid #cbbba7;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+button {
+    margin-top: 8px;
+    padding: 8px 14px;
+    background-color: #5c3d2e;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #462e22;
+}
+
+.btn-secundario {
+    background-color: #8d8075;
+}
+
+.btn-secundario:hover {
+    background-color: #6f645b;
+}
+
+.btn-excluir {
+    background-color: #b23a3a;
+    margin-left: 6px;
+}
+
+.btn-excluir:hover {
+    background-color: #8d2c2c;
+}
+
+.acoes-form {
+    display: flex;
+    gap: 10px;
+}
+
+.oculto {
+    display: none;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #dfd3c3;
+    padding: 8px;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background-color: #ede4d8;
+}
+
+td button {
+    margin-top: 0;
+    padding: 5px 10px;
+    font-size: 13px;
+}
+
+.mensagem {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    min-height: 20px;
+}
+
+.mensagem.sucesso {
+    color: #1f6f3d;
+}
+
+.mensagem.erro {
+    color: #b23a3a;
+}

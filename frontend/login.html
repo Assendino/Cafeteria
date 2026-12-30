@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafeteria Central - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Cafeteria Central</h1>
+        <nav>
+            <a href="index.html">Bebidas</a>
+            <a href="login.html" class="ativo">Login / Cadastro</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <p id="mensagem" class="mensagem"></p>
+
+        <section class="card">
+            <h2>Login</h2>
+            <form id="form-login" novalidate>
+                <label for="login-email">E-mail:</label>
+                <input type="email" id="login-email" placeholder="Ex.: ana@cafeteria.com">
+
+                <label for="login-senha">Senha:</label>
+                <input type="password" id="login-senha" placeholder="Digite sua senha">
+
+                <button type="submit">Entrar</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Cadastrar Usuário</h2>
+            <form id="form-usuario" novalidate>
+                <label for="usuario-nome">Nome:</label>
+                <input type="text" id="usuario-nome" placeholder="Nome completo">
+
+                <label for="usuario-email">E-mail:</label>
+                <input type="email" id="usuario-email" placeholder="Ex.: novo@cafeteria.com">
+
+                <label for="usuario-senha">Senha (mín. 4 caracteres):</label>
+                <input type="password" id="usuario-senha" placeholder="Digite uma senha">
+
+                <button type="submit">Cadastrar</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
