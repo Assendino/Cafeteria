@@ -17,7 +17,6 @@ API REST simples em **Node.js + Express** com persistência em arquivos JSON (`d
 - Caio Henrique Batista de Lima (`Caio.batista@aluno.uepb.edu.br`matricula: 2025206510054)
 - Marcos Vincius de Lima de Araujo (`vinicius.l@aluno.uepb.edu.br` matricula: 2025206512000 )
 - Antony de Oliveira do Nascimento (`antony.oliveira@aluno.uepb.edu.br`matricula: 2025206510035 )
-> Todos os integrantes estão cadastrados em `data/usuarios.json` com senha genérica `1234`. Atualize tanto este arquivo quanto `data/usuarios.json` com os dados reais do grupo antes de publicar no GitHub.
 
 ## Estrutura de Pastas
 
